@@ -1,4 +1,5 @@
 {
+<<<<<<< HEAD
   "name": "backend",
   "version": "1.0.0",
   "description": "",
@@ -15,6 +16,9 @@
   "dependencies": {
     "cors": "^2.8.5",
     "express": "^5.2.1",
+=======
+  "dependencies": {
+>>>>>>> dadb8d8a4f7d103fa5ed951044adb32827684689
     "mysql2": "^3.16.1"
   }
 }
